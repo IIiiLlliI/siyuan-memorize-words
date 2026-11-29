@@ -1,0 +1,2 @@
+.protyle-wysiwyg [data-type="NodeTable"] td.vocab-native-table-masked { filter:blur(5px); user-select:none; transition:filter .12s ease; }
+.protyle-wysiwyg [data-type="NodeTable"] td.vocab-native-table-masked:hover { filter:none; user-select:text; }

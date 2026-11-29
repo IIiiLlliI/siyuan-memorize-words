@@ -1,0 +1,25 @@
+{
+  "name": "siyuan-memorize-words",
+  "author": "Jeeger",
+  "url": "https://github.com/IIiiLlliI/siyuan-memorize-words",
+  "version": "1.0.0",
+  "minAppVersion": "3.8.2",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "all"
+  ],
+  "displayName": {
+    "default": "Memorize Words",
+    "zh-CN": "背单词"
+  },
+  "description": {
+    "default": "Add two new features to the table component: column filtering and row shuffling, to facilitate painless vocabulary memorization.",
+    "zh-CN": "为表格组件新增两个小功能：列模糊、行打乱，实现无痛背单词。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README_zh_CN.md"
+  }
+}
