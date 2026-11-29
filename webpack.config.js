@@ -5,7 +5,7 @@ const ZipPlugin = require("zip-webpack-plugin");
 module.exports = (_, argv) => {
   const prod = argv.mode === "production";
   const plugins = [new MiniCssExtractPlugin({ filename: prod ? "dist/index.css" : "index.css" })];
-  if (prod) plugins.push(new CopyPlugin({ patterns: ["plugin.json", "README.md", "README_zh_CN.md", "LICENSE", "CHANGELOG.md", { from: "assets", to: "dist/assets" }] }));
+  if (prod) plugins.push(new CopyPlugin({ patterns: ["plugin.json", "README.md", "README_zh_CN.md", "LICENSE", "CHANGELOG.md", "icon.png", "preview.png", { from: "assets", to: "dist/assets" }] }));
   if (prod) plugins.push(new ZipPlugin({ filename: "package.zip", path: path.resolve(__dirname, "dist"), pathMapper: p => p.replace(/^dist[\\/]/, "") }));
   return {
     mode: argv.mode || "development", watch: argv.mode !== "production",
@@ -15,6 +15,7 @@ module.exports = (_, argv) => {
     plugins,
   };
 };
+
 
 
 
